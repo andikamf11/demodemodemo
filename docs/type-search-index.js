@@ -1,0 +1,1 @@
+typeSearchIndex = [{"p":"Tugas2_3","l":"AbstractMotor"},{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"Tugas2_3","l":"displayMotor"},{"p":"Tugas2_3","l":"Main"}];updateSearchResults();
